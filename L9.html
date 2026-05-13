@@ -1,0 +1,62 @@
+<!-- <!DOCTYPE html>
+<html>
+    <body>
+        <h2 id = "text"> loading...</h2>
+    </body>
+
+    <script>
+        setTimeout(()=> {
+            document.getElementById("text").innerHTML = "yajji😁";
+        },3000);
+    </script>
+</html> -->
+<!-- <html>
+    <head>
+        <title>hello</title>
+    </head>
+    <body>
+        <h3> even numbers animation </h3>
+        <div id = "output"></div>
+        <script>
+            let numbers = [1,2,3,4,5,6];
+            let evens = numbers.filter(n=> n%2 ===0);
+            let doubled = evens.map(n = n*2);
+            let i = 0;
+            function show() {
+                if(i < doubled.length) {
+                    document.getElementById("output").innerHTML += doubled[i] + " ";
+                    i++;
+                    setTimeout(show,1000);
+                }
+            }
+            show();
+        </script>
+    </body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>discounted products</h3>
+    <div id="output"></div>
+    <script>
+        let products=[
+            {name:"laptop",price:50000},
+            {name:"mouse",price:500},
+            {name:"phone",price:30000},
+            {name:"pen",price:50}
+        ];
+        let costly=products.filter(p=>p.price>1000);
+        let discounted=costly.map(p=>({
+            name:p.name,
+            newPrice:p.price*0.8//apply 20% discount
+        }))
+        let i =0;
+        
+    </script>
+</body>
+</html>

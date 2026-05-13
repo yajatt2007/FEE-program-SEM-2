@@ -1,0 +1,38 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>simple json example</title>
+</head>
+
+<body>
+    <h2>student info</h2>
+    <p id="demo"></p>
+    <script>
+        let data = '{"name":"yajatt","marks":90}';
+        let obj = JSON.parse(data);
+        document.getElementById("demo").innerHTML = obj.name + " got " + obj.marks + " marks";
+    </script>
+</body>
+
+</html>
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h3>convert object to JSON</h3>
+    <p id="demo"></p>
+    <script>
+        let student={name:"yajatt",marks:90};
+        let jsonData=JSON.stringify(student);
+        document.getElementById("demo").innerHTML=jsonData;
+    </script>
+</body>
+</html>

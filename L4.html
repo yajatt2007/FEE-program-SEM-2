@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>
+            password attemnpts
+        </title>
+    </head>
+    <body>
+        <h2> 3 attempts allowed</h2>
+        <input type = "password" id = "pwd">
+        <button onclick = "check()" > submit </button>
+        <p id = "msg"></p>
+        <script>
+            let attempts = 0;
+            function check() {
+                attempts++;
+                if(document.getElementById("pwd").value == "admin"){
+                    document.getElementById("msg").innerHTML = "Access Granted";
+                }
+                else if(attempts < 3){
+                    document.getElementById("msg").innerHTML = "wrong password.attemptsleft:" + (3 - attempts);
+                }
+                else{
+                    document.getElementById("msg").innerHTML = "account locked";
+                }
+            }
+        </script>
+    </body>
+</html>
+
+
+

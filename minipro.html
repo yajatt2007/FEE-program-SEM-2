@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Railway Booking System</title>
+    <link rel="stylesheet" href="minipro.css">
+</head>
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <nav>
+            <div class="logo">🚆 RailBook</div>
+
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#search">Book Ticket</a></li>
+                <li><a href="#trains">Trains</a></li>
+                <li><a href="#">PNR Status</a></li>
+                <li><a href="#">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Book Railway Tickets Online</h1>
+            <p>Fast • Secure • Easy Booking</p>
+        </div>
+    </section>
+
+
+    <!-- Search Section -->
+    <section class="search-section" id="search">
+
+        <h2>Search Trains</h2>
+
+        <div class="search-box">
+            <input type="text" id="from" placeholder="From Station">
+            <input type="text" id="to" placeholder="To Station">
+            <input type="date" id="date">
+
+            <button id="searchBtn">Search Trains</button>
+        </div>
+
+    </section>
+
+
+    <!-- Train List -->
+    <section class="trains-section" id="trains">
+
+        <h2>Available Trains</h2>
+
+        <div id="trainContainer" class="train-container">
+
+        </div>
+
+    </section>
+
+
+    <!-- Booking Popup -->
+    <div class="popup" id="popup">
+
+        <div class="popup-content">
+
+            <span id="closePopup">&times;</span>
+
+            <h2>Book Ticket</h2>
+
+            <input type="text" id="passengerName" placeholder="Passenger Name">
+
+            <input type="number" id="passengerAge" placeholder="Age">
+
+            <select id="seatType">
+                <option>Sleeper</option>
+                <option>AC</option>
+                <option>General</option>
+            </select>
+
+            <button id="confirmBooking">Confirm Booking</button>
+
+        </div>
+
+    </div>
+
+
+    <script src="minipro.js"></script>
+
+</body>
+</html>

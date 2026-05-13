@@ -1,0 +1,70 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title></title>
+</head>
+<body>
+    <h2>Guess the number (1-10)</h2>
+    <input type="number" id="guess" placeholder="Enter your guess"><br><br>
+    <button type="button" onclick="checkGuess()">Submit</button>
+    p id="result"></p>
+    <script>
+        function checkGuess(){
+            let randomnumber=Math.floor(Math.random()*10)+1;
+            let userguess=document.getElementById("guess").value;
+            if(userguess==randomnumber){
+                document.getElementById("result").innerHTML="Congratulations! You guessed the number.";
+            }
+            else{
+                document.getElementById("result").innerHTML="Sorry, the correct number was "+randomnumber+". Try again!";
+            }
+        }
+        </script>
+</body>
+</html> -->
+<!-- <html>
+<head>
+    <title>theme changer</title>
+    <style>
+    body{
+    text-align:centre;
+    font-family: Arial;
+    transition: 0.5s;
+    }
+    button{
+        padding: 10px 15px;
+        margin: 10px;
+        cursor:pointer;
+    }
+    </style>
+</head>
+<body>
+    <h2>dynamic theme changer</h2>
+    <button onclick="changeColor()">change background color</button>
+    <button onclick="toggleMode()">Dark/light Mode</button>
+    <script>
+        function getRandomColor(){
+            let letters="0123456789ABCDEF";
+            let color="#";
+            for(let i=0;i<6;i++){
+                color+=letters[Math.floor(Math.random()*16)];
+            }
+            return color;
+        }
+        function changeColor(){
+            document.body.style.backgroundColor=getRandomColor();
+        }
+        function toggleMode(){
+        if (document.body.style.backgroundColor==="black"){
+        document.body.style.backgroundColor="white";
+        document.body.style.color="black";
+       }else{
+        document.body.style.backgroundColor="black";
+        document.body.style.color="white";
+       }
+    }
+    </script>
+</body>
+</html> -->

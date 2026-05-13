@@ -1,0 +1,123 @@
+
+<!-- <html>
+<head>
+    <title></title>
+</head>
+<body>
+    <button id="btn">click me</button>
+    <script>
+        const btn=document.getElementById("btn");
+        btn.addEventListener("click",function(){
+            console.log(this);//refers to button
+        });
+        btn.addEventListener("click",()=>{
+            console.log(this);//window object
+        });
+    </script>
+</body>
+</html> 
+<html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="counter()">click counter</button>
+    <script>
+        function outer(){
+            let count=0;
+            return function inner(){
+                count++;
+                alert("count="+count);
+            };
+        }
+        const counter=outer();
+    </script>
+</body>
+</html> -->
+<!-- <html>
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <button onclick="process(showMessage)">click</button>
+    <script>
+        function process(callback)
+        {
+            callback();
+        }
+        function showMessage()
+        {
+            alert("callback Function executed!");
+        }
+    </script>
+</body>
+</html> -->
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="name" placeholder="enter name">
+    <button onclick="display()">submit</button>
+    <p id="output"></p>
+    <script>
+        const display=()=>{
+            let name=document.getElementById("name").value;
+            document.getElementById("output").innerText=`Welcom,${name}`;
+        };
+    </script>
+</body>
+</html> -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div class="container">
+        <h2>student registration</h2>
+        <Input type="text" id="name" placeholder="student name"><br><br>
+        <Input type="text" id="m1" placeholder="marks 1"><br><br>
+        <Input type="text" id="m2" placeholder="marks 2"><br><br>
+        <Input type="text" id="m3" placeholder="marks 3"><br><br>
+        <button onclick="calculate()">calculate result</button>
+        <p id="output"></p>
+    </div>
+    <script>
+        function calculate(){
+            let name=document.getElementById("name").value;
+            let m1=Number(document.getElementById("m1").value);
+            let m2=Number(document.getElementById("m2").value);
+            let m3=Number(document.getElementById("m3").value);
+            if(name==="" || m1===0 || m2===0|| m3===0){
+                document.getElementById("output").innerHTML="please fill all details correctly!";
+                return;}
+                let total = getTotal(m1,m2,m3);
+                let percentage = getPercentage(total);
+                let grade = getGrade(percentage);
+                document.getElementById("output").innerHTML=
+                `Name:${name}<br>
+                Total:${total}<br>
+                Percentage:${percentage}%<br>
+                Grade:${grade}`;
+        }
+        function getTotal(a,b,c){
+            return a+b+c;
+        }
+        function getPercentage(total){
+            return(total/300*100).toFixed(2);
+        }
+        function getGrade(per){
+            if(per>=80) return"A";
+            else if(per>=60) return"B";
+            else if(per>=40) return"C";
+            else return "fail";
+        }
+    </script>
+</body>
+</html>

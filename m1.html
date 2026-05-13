@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RailBook Pro</title>
+
+  <link rel="stylesheet" href="m1.css">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+
+    <nav>
+
+      <div class="logo">🚆 RailBook Pro</div>
+
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#search">Search</a></li>
+        <li><a href="#trains">Trains</a></li>
+        <li><a href="#bookings">My Tickets</a></li>
+      </ul>
+
+    </nav>
+
+  </header>
+
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+
+    <div class="overlay"></div>
+
+    <div class="hero-content">
+      <h1>India’s Smart Railway Booking Platform</h1>
+      <p>Book tickets • Track journeys • Travel smarter</p>
+    </div>
+
+  </section>
+
+
+  <!-- Search -->
+  <section class="search-section" id="search">
+
+    <h2>Search Trains</h2>
+
+    <div class="search-box">
+
+      <input type="text" id="from" placeholder="From Station">
+
+      <input type="text" id="to" placeholder="To Station">
+
+      <input type="date" id="date">
+
+      <button id="searchBtn">Search</button>
+
+    </div>
+
+  </section>
+
+
+  <!-- Train List -->
+  <section class="trains-section" id="trains">
+
+    <h2>Available Trains</h2>
+
+    <div class="train-container" id="trainContainer"></div>
+
+  </section>
+
+
+  <!-- Booking History -->
+  <section class="booking-history" id="bookings">
+
+    <h2>My Booked Tickets</h2>
+
+    <div id="bookingContainer" class="booking-container">
+
+      <p class="empty">No Tickets Booked Yet</p>
+
+    </div>
+
+  </section>
+
+
+  <!-- Popup -->
+  <div class="popup" id="popup">
+
+    <div class="popup-content">
+
+      <span id="closePopup">×</span>
+
+      <h2>Book Ticket</h2>
+
+      <input type="text" id="passengerName" placeholder="Passenger Name">
+
+      <input type="number" id="passengerAge" placeholder="Passenger Age">
+
+      <select id="seatType">
+        <option>General</option>
+        <option>Sleeper</option>
+        <option>AC</option>
+      </select>
+
+      <button id="confirmBooking">Confirm Booking</button>
+
+    </div>
+
+  </div>
+
+
+  <!-- Notification -->
+  <div class="notification" id="notification">
+    Ticket Booked Successfully ✅
+  </div>
+
+
+  <script src="m1.js"></script>
+
+</body>
+</html>
